@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding "Brain Rot"</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow: hidden; 
+        }
+        .slide {
+            transition: opacity 0.1s ease-in-out, transform 0.3s ease-in-out;
+        }
+        .slide.hidden {
+            opacity: 0;
+            position: absolute;
+            transform: scale(0.95);
+            pointer-events: none;
+        }
+        .slide-content {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .nav-btn {
+            transition: all 0.2s ease-in-out;
+        }
+        .nav-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .nav-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 191, 255, 0.4);
+        }
+        #progress-bar {
+            transition: width 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white flex flex-col h-screen">
+
+    <!-- Progress Bar -->
+    <div class="w-full bg-gray-700 h-1.5">
+        <div id="progress-bar" class="bg-cyan-400 h-1.5"></div>
+    </div>
+
+    <!-- Presentation Container -->
+    <main id="presentation-container" class="relative flex-grow flex items-center justify-center w-full">
+
+        <!-- Slide 1: Title Slide -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center">
+            <div class="slide-content">
+                <h1 class="text-5xl md:text-7xl font-black text-cyan-400 tracking-tight">Understanding "Brain Rot"</h1>
+                <p class="mt-4 text-2xl md:text-3xl text-gray-300">Navigating Mental Well-being in the Digital Age</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: What is "Brain Rot"? -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-cyan-400 mb-6">What is "Brain Rot"?</h2>
+                <p class="text-lg md:text-xl text-gray-300 mb-4">"Brain rot" is just internet slang, not a real medical condition.</p>
+                <p class="text-lg md:text-xl text-gray-300 mb-6">It describes a perceived decline in cognitive ability, critical thinking, and mental acuity resulting from excessive consumption of low-quality, short-form, or unchallenging online content.</p>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-3 inline-block bg-gray-800 p-6 rounded-lg">
+                    <li><strong class="text-cyan-400">Characterized by:</strong> Shortened attention spans, reliance on slang, and difficulty with deep, focused thought.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Slide 3: The Digital Environment -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content w-full max-w-4xl">
+                 <h2 class="text-4xl md:text-5xl font-bold text-cyan-400 mb-6">The Source: The Modern Digital Environment</h2>
+                 <p class="text-lg md:text-xl text-gray-300 mb-6">The phenomenon is largely fueled by platforms designed for rapid, passive consumption.</p>
+                 <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                     <li><strong class="text-cyan-400">Endless Scrolling:</strong> Infinite feeds on platforms like TikTok, Instagram Reels, and YouTube Shorts provide a constant stream of new, bite-sized content.</li>
+                     <li><strong class="text-cyan-400">Algorithm-Driven Feeds:</strong> Algorithms prioritize engagement over content quality, often promoting sensationalist or simplistic videos.</li>
+                     <li><strong class="text-cyan-400">Dopamine Loops:</strong> Each short video provides a small hit of dopamine, creating a reward cycle that encourages continuous consumption.</li>
+                 </ul>
+            </div>
+        </div>
+        
+        <!-- Slide 4: Consequence 1: Diminished Attention Span -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-red-400 mb-6">Consequence 1: Diminished Attention Span</h2>
+                <p class="text-lg md:text-xl text-gray-300 mb-6">Constant exposure to rapid, 15-60 second videos trains the brain to expect constant stimulation.</p>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                    <li><strong class="text-red-400">Difficulty with Long-Form Content:</strong> Reading books, watching movies, or listening to lectures becomes challenging.</li>
+                    <li><strong class="text-red-400">Impaired Focus:</strong> Trouble concentrating on a single task without feeling the urge to switch activities.</li>
+                    <li><strong class="text-red-400">Reduced Patience:</strong> A lower tolerance for information that isn't delivered instantly and entertainingly.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 5: Consequence 2: Impaired Critical Thinking -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+             <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-red-400 mb-6">Consequence 2: Impaired Critical Thinking</h2>
+                <p class="text-lg md:text-xl text-gray-300 mb-6">Passive consumption discourages active analysis and evaluation of information.</p>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                    <li><strong class="text-red-400">Surface-Level Understanding:</strong> Memes and short clips present complex topics without nuance, leading to shallow comprehension.</li>
+                    <li><strong class="text-red-400">Susceptibility to Misinformation:</strong> Without the habit of questioning, it's easier to accept false or misleading information.</li>
+                    <li><strong class="text-red-400">Echo Chambers:</strong> Algorithms reinforce existing beliefs, reducing exposure to diverse perspectives.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 6: Consequence 3: Language and Communication -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-red-400 mb-6">Consequence 3: Language & Communication</h2>
+                <p class="text-lg md:text-xl text-gray-300 mb-6">The language of the internet can begin to dominate real-world communication.</p>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                    <li><strong class="text-red-400">Oversimplification:</strong> Nuanced ideas are replaced with internet slang, memes, or trending audio clips.</li>
+                    <li><strong class="text-red-400">"Terminally Online" Dialogue:</strong> Difficulty communicating with those not familiar with niche internet subcultures.</li>
+                    <li><strong class="text-red-400">Reduced Vocabulary:</strong> A potential decline in descriptive vocabulary in favor of repetitive, trending phrases.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 7: Consequence 4: Social and Emotional Effects -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-red-400 mb-6">Consequence 4: Social & Emotional Effects</h2>
+                <p class="text-lg md:text-xl text-gray-300 mb-6">The digital world can start to feel more real than the physical one.</p>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                    <li><strong class="text-red-400">Social Comparison:</strong> Curated lives online can lead to feelings of inadequacy, anxiety, and depression.</li>
+                    <li><strong class="text-red-400">Fear of Missing Out (FOMO):</strong> The pressure to stay constantly updated on trends can be mentally exhausting.</li>
+                    <li><strong class="text-red-400">Weakened Social Skills:</strong> Replacing face-to-face interaction can hinder real-world social development.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 8: How to Combat "Brain Rot" -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-green-400 mb-6">How to Combat "Brain Rot"</h2>
+                <p class="text-lg md:text-xl text-gray-300 mb-6">The key is mindful and intentional consumption of media.</p>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                    <li><strong class="text-green-400">Curate Your Feeds:</strong> Actively follow educational or inspiring accounts. Unfollow low-quality content.</li>
+                    <li><strong class="text-green-400">Set Time Limits:</strong> Use app timers to reduce scrolling time, especially before bed.</li>
+                    <li><strong class="text-green-400">Engage in "Deep Work":</strong> Set aside distraction-free time for activities requiring sustained focus.</li>
+                    <li><strong class="text-green-400">Prioritize Real-World Hobbies:</strong> Engage in activities that don't involve a screen.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 9: A Balanced Perspective -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+             <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-green-400 mb-6">A Balanced Perspective</h2>
+                <p class="text-lg md:text-xl text-gray-300 mb-6">The goal isn't to abandon the internet, but to use it wisely.</p>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                    <li><strong class="text-green-400">Positives of Online Culture:</strong> The internet allows for rapid information sharing, community building, and creativity.</li>
+                    <li><strong class="text-green-400">The Power of Choice:</strong> We can control what we consume and use digital tools for learning and connection.</li>
+                    <li><strong class="text-green-400">The Key is Balance:</strong> The problem arises from imbalance, not from the technology itself.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 10: Conclusion -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content w-full max-w-4xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-cyan-400 mb-6">Conclusion: Take Control of Your Digital Diet</h2>
+                <ul class="text-left text-lg md:text-xl text-gray-300 space-y-4">
+                    <li><strong class="text-cyan-400">Recognize the Signs:</strong> Be aware of a shortening attention span or a declining desire for complex information.</li>
+                    <li><strong class="text-cyan-400">Be an Active User:</strong> Don't just consume. Create, engage in thoughtful discussions, and use the internet as a tool.</li>
+                    <li><strong class="text-cyan-400">Your Mind is a Muscle:</strong> Challenge it with books, documentaries, and hobbies to keep it strong.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 12: Thank You -->
+        <div class="slide w-full h-full flex flex-col items-center justify-center p-8 text-center hidden">
+            <div class="slide-content">
+                <h2 class="text-6xl md:text-8xl font-black text-cyan-400">Thank You</h2>
+                <br>
+                <p class="text-lg md:text-xl text-gray-300">Praveen Panigrahi</p>
+                <p class="text-lg md:text-xl text-gray-300">Shivraj Singh</p>
+            </div>
+        </div>
+        
+    </main>
+
+    <!-- Navigation Controls -->
+    <footer class="flex items-center justify-center w-full p-4 bg-gray-900/50">
+        <div class="flex items-center space-x-6">
+            <button id="prev-btn" class="nav-btn bg-cyan-600 text-white font-bold py-2 px-6 rounded-lg shadow-lg">
+                Previous
+            </button>
+            <span id="slide-counter" class="text-lg font-semibold text-gray-300"></span>
+            <button id="next-btn" class="nav-btn bg-cyan-600 text-white font-bold py-2 px-6 rounded-lg shadow-lg">
+                Next
+            </button>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const slideCounter = document.getElementById('slide-counter');
+            const progressBar = document.getElementById('progress-bar');
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            function showSlide(index) {
+
+                const currentContent = slides[currentSlide].querySelector('.slide-content');
+                if (currentContent) currentContent.style.animation = 'none';
+
+                slides.forEach((slide, i) => {
+                    if (i === index) {
+                        slide.classList.remove('hidden');
+                    } else {
+                        slide.classList.add('hidden');
+                    }
+                });
+                
+                // Trigger reflow and add animation class back
+                const newContent = slides[index].querySelector('.slide-content');
+                if (newContent) {
+                    newContent.style.animation = 'none'; 
+                    void newContent.offsetWidth; 
+                    newContent.style.animation = 'fadeIn 0.8s ease-in-out';
+                }
+
+                currentSlide = index;
+                updateControls();
+            }
+
+            function updateControls() {
+                slideCounter.textContent = `${currentSlide + 1} / ${totalSlides}`;
+                const progressPercentage = ((currentSlide + 1) / totalSlides) * 100;
+                progressBar.style.width = `${progressPercentage}%`;
+                prevBtn.disabled = currentSlide === 0;
+                nextBtn.disabled = currentSlide === totalSlides - 1;
+            }
+
+            function goToNextSlide() {
+                if (currentSlide < totalSlides - 1) {
+                    showSlide(currentSlide + 1);
+                }
+            }
+
+            function goToPrevSlide() {
+                if (currentSlide > 0) {
+                    showSlide(currentSlide - 1);
+                }
+            }
+            
+            // Event Listeners for buttons
+            nextBtn.addEventListener('click', goToNextSlide);
+            prevBtn.addEventListener('click', goToPrevSlide);
+
+            // Event Listener for keyboard arrows
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight' || e.key === ' ') { 
+                    goToNextSlide();
+                } else if (e.key === 'ArrowLeft') {
+                    goToPrevSlide();
+                }
+            });
+            showSlide(0);
+        });
+    </script>
+</body>
+</html>
